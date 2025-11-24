@@ -1,0 +1,17 @@
+Create the following folder structure:
+
+./ontologies
+./ontologies/{onto_name}
+./ontologies/{onto_name}/world
+./ontologies/{onto_name}/emb
+
+Add the following files:
+
+./ontologies/{onto_name}/{onto_name}.owl
+./ontologies/{onto_name}/{onto_name}_TBox.txt
+
+
+
+In order to create the {onto_name}_TBox.txt file:
+cd setup
+groovy ./GetTBox.groovy ./{onto_name}.owl > ./{onto_name}_TBox.txt
